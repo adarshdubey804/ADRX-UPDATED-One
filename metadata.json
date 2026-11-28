@@ -1,0 +1,5 @@
+{
+  "name": "ADR•X — Sertraline Signal Explorer",
+  "description": "An Interpretable, Leakage-Aware Machine Learning Framework for Adverse Drug Reaction Signal Detection Using FAERS Pharmacovigilance Data",
+  "requestFramePermissions": []
+}

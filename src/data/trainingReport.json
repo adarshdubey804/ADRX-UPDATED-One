@@ -1,0 +1,559 @@
+{
+  "trainedAt": "2026-11-28T15:41:04.310Z",
+  "dataSource": "FDA openFDA FAERS Sertraline Reports (2015–2026 Cleaned & Deduplicated)",
+  "selectedConfig": "depth4-leaves12-mono",
+  "hyperparameters": {
+    "learningRate": 0.04,
+    "maxDepth": 4,
+    "maxLeaves": 12,
+    "minChildSamples": 20,
+    "regLambda": 4,
+    "regAlpha": 0.5,
+    "subsample": 0.85,
+    "colsampleByTree": 0.75
+  },
+  "audit": {
+    "rawFetched": 6000,
+    "duplicatesRemoved": 0,
+    "pediatricOrInvalidAgeDropped": 401,
+    "unknownSexDropped": 2,
+    "missingSertralineEntryDropped": 0,
+    "nonPrimarySuspectDropped": 3815,
+    "confoundingNonAdrDropped": 732,
+    "directDoseExtracted": 507,
+    "doseImputed": 543,
+    "weightObserved": 390,
+    "weightImputed": 660,
+    "cleanSampleCount": 1050,
+    "seriousCount": 736,
+    "nonSeriousCount": 314,
+    "leakyFeaturesExcluded": [
+      "PRR",
+      "ROR",
+      "logPRR",
+      "logROR",
+      "a_count",
+      "total_count",
+      "reaction_meddra_pt"
+    ],
+    "constantFeaturesPruned": 208,
+    "monotoneConstraintsEnforced": true,
+    "trainSize": 839,
+    "valSize": 211,
+    "activeFeatureCount": 26,
+    "treeCount": 136
+  },
+  "crossValidation": {
+    "folds": 5,
+    "aucMean": 0.6803,
+    "aucStd": 0.0309,
+    "prAucMean": 0.8176,
+    "brierMean": 0.2236,
+    "foldAucs": [
+      0.7299,
+      0.6473,
+      0.6475,
+      0.6877,
+      0.6892
+    ]
+  },
+  "validation": {
+    "primary": {
+      "name": "Imbalance-Adjusted LightGBM v2 (FAERS Clean)",
+      "auc": 0.7299,
+      "prAuc": 0.8571,
+      "rocPoints": [
+        {
+          "fpr": 0,
+          "tpr": 0
+        },
+        {
+          "fpr": 0,
+          "tpr": 0.0135
+        },
+        {
+          "fpr": 0,
+          "tpr": 0.0405
+        },
+        {
+          "fpr": 0.0159,
+          "tpr": 0.0473
+        },
+        {
+          "fpr": 0.0159,
+          "tpr": 0.0676
+        },
+        {
+          "fpr": 0.0159,
+          "tpr": 0.0878
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.0946
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.1081
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.1284
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.1419
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.1554
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.1757
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.1959
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.2095
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.2297
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.2432
+        },
+        {
+          "fpr": 0.0317,
+          "tpr": 0.2568
+        },
+        {
+          "fpr": 0.0476,
+          "tpr": 0.2635
+        },
+        {
+          "fpr": 0.0476,
+          "tpr": 0.2838
+        },
+        {
+          "fpr": 0.0476,
+          "tpr": 0.3108
+        },
+        {
+          "fpr": 0.0476,
+          "tpr": 0.3243
+        },
+        {
+          "fpr": 0.0794,
+          "tpr": 0.3243
+        },
+        {
+          "fpr": 0.0794,
+          "tpr": 0.3378
+        },
+        {
+          "fpr": 0.0794,
+          "tpr": 0.3514
+        },
+        {
+          "fpr": 0.0794,
+          "tpr": 0.3649
+        },
+        {
+          "fpr": 0.0794,
+          "tpr": 0.3784
+        },
+        {
+          "fpr": 0.0794,
+          "tpr": 0.3919
+        },
+        {
+          "fpr": 0.0952,
+          "tpr": 0.3986
+        },
+        {
+          "fpr": 0.1111,
+          "tpr": 0.4054
+        },
+        {
+          "fpr": 0.127,
+          "tpr": 0.4122
+        },
+        {
+          "fpr": 0.1587,
+          "tpr": 0.4189
+        },
+        {
+          "fpr": 0.1746,
+          "tpr": 0.473
+        },
+        {
+          "fpr": 0.1905,
+          "tpr": 0.4797
+        },
+        {
+          "fpr": 0.1905,
+          "tpr": 0.4932
+        },
+        {
+          "fpr": 0.2063,
+          "tpr": 0.5
+        },
+        {
+          "fpr": 0.2063,
+          "tpr": 0.5203
+        },
+        {
+          "fpr": 0.2222,
+          "tpr": 0.5338
+        },
+        {
+          "fpr": 0.2381,
+          "tpr": 0.5405
+        },
+        {
+          "fpr": 0.2381,
+          "tpr": 0.5541
+        },
+        {
+          "fpr": 0.254,
+          "tpr": 0.5608
+        },
+        {
+          "fpr": 0.254,
+          "tpr": 0.5743
+        },
+        {
+          "fpr": 0.2698,
+          "tpr": 0.5811
+        },
+        {
+          "fpr": 0.2857,
+          "tpr": 0.5878
+        },
+        {
+          "fpr": 0.3016,
+          "tpr": 0.5946
+        },
+        {
+          "fpr": 0.3016,
+          "tpr": 0.6081
+        },
+        {
+          "fpr": 0.3016,
+          "tpr": 0.6216
+        },
+        {
+          "fpr": 0.3016,
+          "tpr": 0.6351
+        },
+        {
+          "fpr": 0.3175,
+          "tpr": 0.6419
+        },
+        {
+          "fpr": 0.3175,
+          "tpr": 0.6554
+        },
+        {
+          "fpr": 0.3175,
+          "tpr": 0.6689
+        },
+        {
+          "fpr": 0.3333,
+          "tpr": 0.6757
+        },
+        {
+          "fpr": 0.3492,
+          "tpr": 0.6892
+        },
+        {
+          "fpr": 0.3651,
+          "tpr": 0.6959
+        },
+        {
+          "fpr": 0.381,
+          "tpr": 0.7027
+        },
+        {
+          "fpr": 0.4127,
+          "tpr": 0.7027
+        },
+        {
+          "fpr": 0.4127,
+          "tpr": 0.7162
+        },
+        {
+          "fpr": 0.4127,
+          "tpr": 0.7365
+        },
+        {
+          "fpr": 0.4444,
+          "tpr": 0.7365
+        },
+        {
+          "fpr": 0.4603,
+          "tpr": 0.7432
+        },
+        {
+          "fpr": 0.4762,
+          "tpr": 0.75
+        },
+        {
+          "fpr": 0.4762,
+          "tpr": 0.777
+        },
+        {
+          "fpr": 0.4921,
+          "tpr": 0.7838
+        },
+        {
+          "fpr": 0.4921,
+          "tpr": 0.8041
+        },
+        {
+          "fpr": 0.5079,
+          "tpr": 0.8176
+        },
+        {
+          "fpr": 0.5238,
+          "tpr": 0.8243
+        },
+        {
+          "fpr": 0.5556,
+          "tpr": 0.8243
+        },
+        {
+          "fpr": 0.5714,
+          "tpr": 0.8378
+        },
+        {
+          "fpr": 0.5714,
+          "tpr": 0.8581
+        },
+        {
+          "fpr": 0.5714,
+          "tpr": 0.8716
+        },
+        {
+          "fpr": 0.6032,
+          "tpr": 0.8851
+        },
+        {
+          "fpr": 0.6032,
+          "tpr": 0.8986
+        },
+        {
+          "fpr": 0.619,
+          "tpr": 0.9054
+        },
+        {
+          "fpr": 0.6349,
+          "tpr": 0.9122
+        },
+        {
+          "fpr": 0.6825,
+          "tpr": 0.9324
+        },
+        {
+          "fpr": 0.6984,
+          "tpr": 0.9392
+        },
+        {
+          "fpr": 0.7302,
+          "tpr": 0.9392
+        },
+        {
+          "fpr": 0.7619,
+          "tpr": 0.9392
+        },
+        {
+          "fpr": 0.7937,
+          "tpr": 0.9392
+        },
+        {
+          "fpr": 0.8254,
+          "tpr": 0.9392
+        },
+        {
+          "fpr": 0.8413,
+          "tpr": 0.9459
+        },
+        {
+          "fpr": 0.9206,
+          "tpr": 0.9932
+        },
+        {
+          "fpr": 0.9524,
+          "tpr": 1
+        },
+        {
+          "fpr": 0.9841,
+          "tpr": 1
+        },
+        {
+          "fpr": 1,
+          "tpr": 1
+        }
+      ],
+      "metricsAt05": {
+        "threshold": 0.5,
+        "confusionMatrix": {
+          "tn": 43,
+          "fp": 20,
+          "fn": 50,
+          "tp": 98
+        },
+        "accuracy": 0.6682,
+        "sensitivity": 0.6622,
+        "specificity": 0.6825,
+        "precision": 0.8305,
+        "f1": 0.7368,
+        "brierScore": 0.2127
+      },
+      "metricsAtOptimal": {
+        "threshold": 0.5,
+        "confusionMatrix": {
+          "tn": 43,
+          "fp": 20,
+          "fn": 50,
+          "tp": 98
+        },
+        "accuracy": 0.6682,
+        "sensitivity": 0.6622,
+        "specificity": 0.6825,
+        "precision": 0.8305,
+        "f1": 0.7368,
+        "brierScore": 0.2127
+      }
+    },
+    "baseline": {
+      "name": "Unweighted Baseline LightGBM v2 (FAERS Clean)",
+      "auc": 0.7255,
+      "prAuc": 0.8553,
+      "brierScore": 0.1816,
+      "accuracy": 0.7393,
+      "treeCount": 133
+    },
+    "previousLegacyAuc": 0.545
+  },
+  "globalShapImportance": [
+    {
+      "feature": "female",
+      "meanAbsShap": 0.35116
+    },
+    {
+      "feature": "dose_per_kg",
+      "meanAbsShap": 0.16314
+    },
+    {
+      "feature": "concomitant_drug_count",
+      "meanAbsShap": 0.15457
+    },
+    {
+      "feature": "age_dose_interaction",
+      "meanAbsShap": 0.10556
+    },
+    {
+      "feature": "age",
+      "meanAbsShap": 0.10372
+    },
+    {
+      "feature": "cns_adr_risk_score",
+      "meanAbsShap": 0.10232
+    },
+    {
+      "feature": "weight_kg",
+      "meanAbsShap": 0.10087
+    },
+    {
+      "feature": "metabolic_overload_score",
+      "meanAbsShap": 0.04571
+    },
+    {
+      "feature": "bbb_integrity_score",
+      "meanAbsShap": 0.04406
+    },
+    {
+      "feature": "epigenetic_silencing_index",
+      "meanAbsShap": 0.03505
+    },
+    {
+      "feature": "hepatic_clearance_burden",
+      "meanAbsShap": 0.03357
+    },
+    {
+      "feature": "oxidative_stress_score",
+      "meanAbsShap": 0.01657
+    },
+    {
+      "feature": "neuroinflammation_score",
+      "meanAbsShap": 0.01627
+    },
+    {
+      "feature": "cytokine_activation_score",
+      "meanAbsShap": 0.01355
+    },
+    {
+      "feature": "dose_mg",
+      "meanAbsShap": 0.01147
+    },
+    {
+      "feature": "gi_immune_adr_score",
+      "meanAbsShap": 0.01068
+    },
+    {
+      "feature": "serotonergic_load_score",
+      "meanAbsShap": 0.00935
+    },
+    {
+      "feature": "p_gp_activity_score",
+      "meanAbsShap": 0.00379
+    },
+    {
+      "feature": "cyp2d6_activity_score",
+      "meanAbsShap": 0.00317
+    },
+    {
+      "feature": "polypharmacy_flag",
+      "meanAbsShap": 0.00276
+    },
+    {
+      "feature": "sert_expression_score",
+      "meanAbsShap": 0.00226
+    },
+    {
+      "feature": "cyp2c19_activity_score",
+      "meanAbsShap": 0.00206
+    },
+    {
+      "feature": "gut_microbiome_dysbiosis",
+      "meanAbsShap": 0.00087
+    },
+    {
+      "feature": "elderly_flag",
+      "meanAbsShap": 0.00054
+    },
+    {
+      "feature": "liver_disease_flag",
+      "meanAbsShap": 0
+    },
+    {
+      "feature": "sert_protein_score",
+      "meanAbsShap": 0
+    }
+  ],
+  "faersOrganRates": {
+    "GI": 14.7,
+    "CNS": 27.6,
+    "Sexual": 4.9,
+    "Cardiac": 6.9,
+    "Hepatic": 2.2,
+    "Metabolic": 5.2,
+    "Immune": 11.4
+  }
+}

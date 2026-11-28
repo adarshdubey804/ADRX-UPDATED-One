@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* =====================================================
+   ADR•X — TRANSLATIONAL PHARMACOVIGILANCE THEME
+   Elite Academic • Clean • Publication Grade
+   Ported directly from /styles/styles.css
+===================================================== */
+
+:root,
+:root[data-theme="light"] {
+  --bg-primary: #f6f8fb;
+  --bg-card: #ffffff;
+  --text-primary: #1e293b;
+  --text-strong: #0f172a;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+}
+
+:root[data-theme="dark"] {
+  --bg-primary: #0f172a;
+  --bg-card: #1e293b;
+  --text-primary: #e2e8f0;
+  --text-strong: #ffffff;
+  --text-muted: #94a3b8;
+  --border-color: #334155;
+}
+
+html,
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: 0.01em;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.research-header-strong {
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.research-main-title {
+  font-size: 44px;
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: var(--text-strong);
+}
+
+.research-project-title {
+  font-size: 26px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-top: 4px;
+  color: var(--text-primary);
+}
+
+.research-context-line {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.research-footer {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.footer-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-strong);
+  margin-bottom: 10px;
+}
+
+.footer-description {
+  font-size: 13px;
+  color: var(--text-primary);
+  max-width: 820px;
+  margin: 0 auto 14px auto;
+}
+
+.footer-authors {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.footer-disclaimer {
+  font-size: 12px;
+  color: var(--text-muted);
+  max-width: 820px;
+  margin: 0 auto 14px auto;
+}
+
+.footer-meta {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* Custom range slider styling matching clean academic theme */
+input[type="range"] {
+  accent-color: #0f172a;
+}
